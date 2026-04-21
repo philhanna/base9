@@ -94,6 +94,8 @@ The code is organized as a set of J projects, each with a `*.jproj` file that li
 - J developers managing multi-file projects and generated combined scripts
 - J developers comparing files, formatting forms, and inspecting performance traces
 
+# Plan9 Build
+
 ## How the build works
 
 The build is script-driven and expects to run inside J with this checkout registered as the `Main` folder.
