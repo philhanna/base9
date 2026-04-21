@@ -103,8 +103,6 @@ The `regex/` project includes `regex/make/` helper scripts and notes for buildin
 
 Those native-library scripts are separate from the main J-script packaging step described above.
 
----
-
 # Use Cases
 
 This document describes practical use cases from the codebase. It is based on the exported scripts, inline documentation, tests, and build scripts in this repository.
@@ -147,7 +145,7 @@ This document describes practical use cases from the codebase. It is based on th
 12. **Assemble multi-file J projects into generated single-file artifacts.**
     The `project` utilities read `.jproj` files, resolve source members, concatenate project sources, and optionally strip comments when writing generated outputs. See [`project/source.ijs`](./project/source.ijs) and [`project/build.ijs`](./project/build.ijs).
 
-13. **Migrate older project definitions into `.**jproj` format.
+13. **Migrate older project definitions into `.jproj` format.**
     The migration support scans trees for older project files and rewrites them into the newer project format. See [`project/migrate.ijs`](./project/migrate.ijs).
 
 14. **Compare text buffers and files, including comparisons that ignore line-ending differences.**
@@ -164,8 +162,7 @@ This document describes practical use cases from the codebase. It is based on th
 
 ## Supporting use cases
 
-1. **Set up per-user J folder structure and configuration on first
-   run.**
+1. **Set up per-user J folder structure and configuration on first run.**
    The profile code creates user folders such as `projects`, `break`, `config`, `snap`, and `temp`, then hands off to the system boot script. See [`config/profile.ijs`](./config/profile.ijs).
 
 2. **Customize startup behavior with optional user config files.**
